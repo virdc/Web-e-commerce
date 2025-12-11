@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de Zapatillas</title>
+  <link rel="stylesheet" href="../css/shop.css">
+</head>
+<body>
+  <h1>Carrito de Zapatillas</h1>
+
+  <div id="carrito">
+    <table>
+      <thead>
+        <tr>
+          <th>Zapatilla</th>
+          <th>Precio</th>
+          <th>Cantidad</th>
+          <th>Subtotal</th>
+          <th>Acción</th>
+        </tr>
+      </thead>
+      <tbody id="lista-carrito">
+        <!-- Productos agregados dinámicamente -->
+      </tbody>
+    </table>
+    <div id="total">Total: $0</div>
+  </div>
+
+  <script>
+    // Array de zapatillas en el carrito
+    let carrito = [
+      { nombre: "Zapatilla Runner", precio: 7000, cantidad: 2 },
+      { nombre: "Zapatilla Casual", precio: 5500, cantidad: 1 },
+      { nombre: "Zapatilla Sport", precio: 8000, cantidad: 1 }
+    ];
+
+    function mostrarCarrito() {
+      const lista = document.getElementById("lista-carrito");
+      lista.innerHTML = "";
+      let total = 0;
+
+      carrito.forEach((producto, index) => {
+        const subtotal = producto.precio * producto.cantidad;
+        total += subtotal;
+
+        const row = document.createElement("tr");
+        row.innerHTML = `
+          <td>${producto.nombre}</td>
+          <td>$${producto.precio}</td>
+          <td>${producto.cantidad}</td>
+          <td>$${subtotal}</td>
+          <td><button onclick="eliminarProducto(${index})">Eliminar</button></td>
+        `;
+        lista.appendChild(row);
+      });
+
+      document.getElementById("total").textContent = `Total: $${total}`;
+    }
+
+    function eliminarProducto(index) {
+      carrito.splice(index, 1);
+      mostrarCarrito();
+    }
+
+    mostrarCarrito();
+  </script>
+</body>
+</html>

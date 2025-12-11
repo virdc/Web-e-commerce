@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cabecera{
+    display: flex; /* pone en fila el menu*/
+    flex-direction: row;
+    justify-content: space-around;
+    height: 15vh;
+    background-color: rgb(236, 229, 221);
+    align-items: center;
+}
+
+.cont-logo{
+
+    height: 100%;
+    width: 10%;
+
+}
+
+.cont-logo a img{
+    height: 100%;
+    width: 100%;
+}
+
+.cont-menu{
+    width: 40%;
+}
+.menu{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.item-menu a:hover{
+    text-decoration: underline;
+    font-size: 20px;
+    color:rgb(184, 140, 103);
+    transition: .1s;
+}
+
+.section{
+    display: flex;
+    justify-content: center;
+    height: 80vh;
+    background-color:rgb(236, 229, 221);
+
+}
+.contenedor{
+    width: 40vw;
+    background-color:rgb(236, 229, 221);
+    display: flex;
+    justify-content:center;
+    align-items: flex-start;
+    flex-direction: column;
+}
+.imagen{
+    width: 40vw;
+    height: 100%;
+    padding: 20px;
+
+}
+.imagen  img{
+    width: 100%;
+    height: inherit;
+}
+
+.subtitulo {
+  text-align: center;       /* Centra el texto horizontalmente */
+  font-size: 24px;          /* Tamaño de la fuente */
+  font-weight: 500;         /* Grosor de la fuente */
+  color: #474747;           /* Color del subtítulo */
+  margin: 20px 0;           /* Espaciado arriba y abajo */
+}
+
+
+.footer{
+    background-color: black;
+    width: 100%;
+    height: 6vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+

@@ -1,0 +1,13 @@
+.cabecera{
+    background-color: aqua;
+    color: blue;
+}
+.cabecera__titulo{
+    background-color: blue;
+    color:bisque
+}
+
+.cabecera__titulo-rojo{
+    background-color: red;
+    color:white;
+}
